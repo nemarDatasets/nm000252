@@ -1,0 +1,4 @@
+1.1.0 2026-12-19
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit ffc83b78): Rebuilds all EEG recordings losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding using the current MOABB exporter, stored via git-annex on nemar-s3.
+  - Archived prior v1.0.3 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.3/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
