@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Imagined speech EEG dataset — long words condition (Nguyen et al. 2017)",
-  "description": "EEG recordings from six healthy participants performing imagined speech of long words, comprising two word classes (cooperate and independent), with 64 channels recorded at 256 Hz. Trials were cued by auditory beeps and visual cues, and the data were analyzed with Riemannian manifold covariance features and relevance vector machines for brain-computer interface classification. The dataset is re-hosted in BIDS format from the MOABB benchmark collection.",
-  "methods_description": "EEG was acquired with a BrainProducts ActiCHamp system at 256 Hz from 64 channels (60 EEG, 4 EOG) in a 10-20 montage. Participants performed imagined speech cued by five auditory beeps at a 1.4 s rhythm plus visual cues. Preprocessing included 8-70 Hz 5th-order Butterworth bandpass filtering, a 60 Hz notch filter, and adaptive EOG artifact removal. Each 5-second trial was split into three overlapping 2-second epochs.",
+  "description": "EEG recordings from 6 healthy participants performing imagined speech of long words in a two-class paradigm (cooperate vs. independent). Data were recorded from 64 channels at 256 Hz and yielded preprocessed trials suitable for brain-computer interface classification with Riemannian manifold features and relevance vector machines. The dataset is BIDS-formatted and distributed through NEMAR as part of the MOABB benchmark collection.",
+  "methods_description": "EEG was acquired with a BrainProducts ActiCHamp system at 256 Hz from 64 channels (60 EEG, 4 EOG) in a 10-20 montage. Participants imagined speech cued by auditory beeps and visual cues. Preprocessing comprised 8-70 Hz Butterworth bandpass filtering, 60 Hz notch filtering and adaptive EOG artifact removal. Each 5 s trial was split into 3 overlapping 2 s epochs.",
   "license": "other-open",
   "dataset_type": "derivative",
   "authors": {
@@ -19,7 +19,10 @@
       "term": "imagined speech"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Riemannian manifold"
@@ -54,16 +57,18 @@
     "eeg"
   ],
   "sizes": [
-    "1.27 GB (13 files)"
+    "1.76 GB (25 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "f6ba27284014bcd9f274227352f74642f823d968b1d067429159a1a18c8dbd3b"
+  "source_hash": "b87f9e2a29b6439a7a28ab39607cb827e9816f091fb37ea3b778d7de731c040b"
 }
